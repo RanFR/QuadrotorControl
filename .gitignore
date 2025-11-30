@@ -1,5 +1,7 @@
-.catkin_tools/
-build/
-devel/
-logs/
+# IDEs
 .vscode/
+
+# ROS2 build files
+build/
+install/
+log/
